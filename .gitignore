@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Stores (auto-generated)
+stores/chroma_db/
+stores/bm25_index.pkl
+
+# Data (user-supplied)
+data/images/*
+data/captions/*
+!data/images/.gitkeep
+!data/captions/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

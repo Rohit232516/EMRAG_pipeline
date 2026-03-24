@@ -1,0 +1,20 @@
+# LangChain ecosystem
+langchain-core
+langchain-community
+langchain-chroma
+langchain-nomic
+langchain-ollama
+
+# Nomic local inference
+nomic[local]
+
+# Sparse retrieval
+rank-bm25
+
+# Image processing
+pillow
+
+# Utilities
+python-dotenv
+tqdm
+click
